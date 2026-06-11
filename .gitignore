@@ -1,0 +1,15 @@
+# Môi trường ảo Python và Cache
+.venv/
+__pycache__/
+
+# Thư mục chứa file tự động sinh ra
+output/
+media/videos/
+media/Tex/
+
+# File tạm
+concat_list.txt
+
+# Bỏ qua các file rác của hệ điều hành
+.DS_Store
+Thumbs.db
